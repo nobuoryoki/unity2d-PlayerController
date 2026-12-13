@@ -5,7 +5,7 @@ public class PlayerController : MonoBehaviour
 {
     [SerializeField] float radius = 3.0f;
 
-    void Update()
+    void FixedUpdate()
     {
         if (Gamepad.current == null) return;
 
